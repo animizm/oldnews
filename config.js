@@ -2,7 +2,7 @@
 
 // Discord Developer Portal > your app > General Information > Application ID.
 // This number is public. Never put your bot TOKEN in this file.
-const APPLICATION_ID = '';
+const APPLICATION_ID = '1587707441691365408';
 
 // A never-expiring invite to your support server, such as https://discord.gg/abc123
 const SUPPORT_INVITE = '';
