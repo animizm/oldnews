@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy: OldNews</title>
+  <meta name="description" content="What the OldNews Discord bot stores, and what it does not.">
+  <meta property="og:title" content="Privacy policy: OldNews">
+  <meta property="og:description" content="What the OldNews Discord bot stores, and what it does not.">
+  <meta name="theme-color" content="#d3131b">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="index.html">OldNews</a>
+      <nav aria-label="Main">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#setup">Setup</a>
+        <a href="index.html#commands">Commands</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="legal">
+      <h1>Privacy policy</h1>
+      <p>Last updated 29 December 2026</p>
+      <h2>What the bot reads</h2>
+      <p>Discord sends OldNews the messages in channels it can see. It looks for links in the channels your server&rsquo;s admins have chosen to watch. Messages are checked in memory and are not saved.</p>
+      <h2>What the bot stores</h2>
+      <ul>
+        <li>The server&rsquo;s ID, its watched channels, alert title and reaction.</li>
+        <li>For each link in a watched channel: a one-way fingerprint (hash) of the link, and the IDs of the message and channel it was in.</li>
+      </ul>
+      <p>It does not store message text, readable links, usernames or user IDs.</p>
+      <h2>How it is used</h2>
+      <p>Only to spot links that were posted before and to link to the original. Nothing is sold, used for advertising or shared with anyone. Alerts are posted through Discord, whose own privacy policy applies.</p>
+      <h2>How long it is kept</h2>
+      <ul>
+        <li>Deleting a message removes its record.</li>
+        <li>Using <code>/oldnews unwatch</code> removes that channel&rsquo;s records.</li>
+        <li>Removing the bot from a server removes everything held for that server.</li>
+      </ul>
+      <p>If the bot is offline at that moment, a record can remain until it is next looked up or is deleted by hand. You can ask for it to be deleted.</p>
+      <h2>Contact</h2>
+      <p>For questions or deletion requests, contact the person who runs the bot<span data-needs="support" hidden> in the <a data-link="support">support server</a></span>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>OldNews, a Discord bot</p>
+      <a data-link="support" hidden>Support server</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </footer>
+</body>
+</html>

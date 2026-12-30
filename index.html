@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OldNews: a Discord bot for reposted links</title>
+  <meta name="description" content="A Discord bot that spots links your server has already seen, and shames whoever posted them again.">
+  <meta property="og:title" content="OldNews: a Discord bot for reposted links">
+  <meta property="og:description" content="A Discord bot that spots links your server has already seen, and shames whoever posted them again.">
+  <meta name="theme-color" content="#d3131b">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#top">OldNews</a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#setup">Setup</a>
+        <a href="#commands">Commands</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap front">
+      <div>
+        <h1>We&rsquo;ve seen this one</h1>
+        <p class="lead">OldNews spots links your Discord server has already seen, points to the original, and shames whoever posted it again.</p>
+        <div class="actions">
+          <a class="button" data-link="invite" hidden>Add to Discord</a>
+          <a class="button plain" href="#setup">How to set it up</a>
+        </div>
+      </div>
+      <figure class="chat" aria-label="Example of an OldNews alert in Discord">
+        <div class="message">
+          <div class="avatar" style="background:#3f7d58" aria-hidden="true">S</div>
+          <div>
+            <div class="who">sam <small>Today at 4:12 PM</small></div>
+            <div>whoa, has anyone seen this??</div>
+            <div class="url">https://example.com/giant-squid-found</div>
+            <span class="reaction">🦖 1</span>
+          </div>
+        </div>
+        <div class="message">
+          <img class="avatar" src="icon.svg" alt="">
+          <div>
+            <div class="who">OldNews <span class="tag">APP</span> <small>Today at 4:12 PM</small></div>
+            <div class="embed">
+              <b>Old News Alert</b>
+              <p><span class="mention">@sam</span>, if this link were milk, it&rsquo;d be cheese by now.</p>
+              <b>Original post</b>
+              <p><span class="url">Jump to the original</span> by <span class="mention">@alex</span>, 3 days ago</p>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </div>
+
+    <section class="sheet" id="features">
+      <div class="wrap block">
+        <h2>Nothing gets past the editor</h2>
+        <div class="stories">
+          <div><h3>Sees through disguises</h3><p>Tracking tags, mobile addresses and short YouTube links don&rsquo;t fool it. The same story is the same story.</p></div>
+          <div><h3>Knows your back issues</h3><p>When you add a channel, it learns the links in the last 1,000 messages, so it is useful from day one.</p></div>
+          <div><h3>Leaves memes alone</h3><p>Direct images, GIFs and uploads are never flagged. Neither is anything posted by other bots.</p></div>
+          <div><h3>Write your own headline</h3><p>Swap &ldquo;Old News Alert&rdquo; for any title you like.</p></div>
+          <div><h3>Add insult to injury</h3><p>Have it react to every repost with one of your server&rsquo;s own emoji.</p></div>
+          <div><h3>Keeps no diary</h3><p>It stores scrambled fingerprints of links and never saves your messages. <a href="privacy.html">Read the privacy policy</a>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup">
+      <div class="wrap block">
+        <h2>On the beat in a minute</h2>
+        <ol class="steps">
+          <li><h3>Add the bot</h3><p>Choose your server and approve the permissions. You need Manage Server to do this.</p><p data-needs="invite" hidden><a data-link="invite">Add OldNews to Discord</a></p></li>
+          <li><h3>Pick a channel</h3><p>Run <code>/oldnews watch</code> and choose a channel. Repeat for as many as you like.</p></li>
+          <li><h3>Wait for a repost</h3><p>It won&rsquo;t take long. OldNews replies the moment someone shares a link twice.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sheet" id="commands">
+      <div class="wrap block">
+        <h2>Commands</h2>
+        <dl class="commands">
+          <div><dt><code>/oldnews watch</code></dt><dd>Watch a channel and its threads</dd></div>
+          <div><dt><code>/oldnews unwatch</code></dt><dd>Stop watching a channel and forget its links</dd></div>
+          <div><dt><code>/oldnews title</code></dt><dd>Change the alert title, or reset it</dd></div>
+          <div><dt><code>/oldnews reaction</code></dt><dd>Choose a reaction for reposts, or turn it off</dd></div>
+          <div><dt><code>/oldnews settings</code></dt><dd>Show the current settings</dd></div>
+        </dl>
+        <p style="margin-top:1.5rem">All commands need the Manage Server permission.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>OldNews, a Discord bot</p>
+      <a data-link="support" hidden>Support server</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </footer>
+</body>
+</html>
