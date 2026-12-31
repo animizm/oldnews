@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- icon.svg without its shadow, which made the page look off center at tab size, and slightly larger -->
+  <path fill="#b3261c" d="M0 0h512v512H0z"/>
+  <g transform="translate(256 256) rotate(-10) scale(1.1) translate(-256 -256)">
+    <path fill="#f3ead3" d="M92 68h328v376H92z"/>
+    <path fill="#1f1a14" d="M118 96h276v60H118zM118 330h276v16H118zM118 364h276v16H118zM118 398h172v16H118z"/>
+    <path fill="none" stroke="#1f1a14" stroke-width="19" stroke-linecap="round" d="M160 214h54M298 214h54M198 280q58-34 116 0"/>
+    <path fill="#1f1a14" d="M172 218h31v18h-31zM310 218h31v18h-31z"/>
+  </g>
+</svg>
