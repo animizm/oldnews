@@ -7,27 +7,38 @@
   <meta name="description" content="What the OldNews Discord bot stores, and what it does not.">
   <meta property="og:title" content="Privacy policy: OldNews">
   <meta property="og:description" content="What the OldNews Discord bot stores, and what it does not.">
-  <meta name="theme-color" content="#d3131b">
+  <meta name="theme-color" content="#e6dcc3">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script defer src="config.js"></script>
 </head>
 <body>
-  <header class="masthead">
-    <div class="wrap">
-      <a class="brand" href="index.html">OldNews</a>
-      <nav aria-label="Main">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#setup">Setup</a>
-        <a href="index.html#commands">Commands</a>
-      </nav>
+
+  <header class="nameplate">
+    <nav aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#setup">Setup</a>
+      <a href="index.html#commands">Commands</a>
+      <a data-link="support" hidden>Support</a>
+      <a class="add" data-link="invite" hidden>Add to Discord</a>
+    </nav>
+    <div class="title">
+      <p class="ear">All the links you&rsquo;ve already seen</p>
+      <a href="index.html"><img src="nameplate.svg" alt="OldNews" width="702" height="184"></a>
+      <p class="ear"><b>Weather</b> Reposts, heavy at times</p>
+    </div>
+    <div class="folio">
+      <span>Late Edition</span>
+      <span>Yesterday&rsquo;s News, Today</span>
+      <span>Price: Free</span>
     </div>
   </header>
 
-  <main class="wrap">
+  <main>
     <article class="legal">
       <h1>Privacy policy</h1>
-      <p>Last updated 29 December 2026</p>
+      <p class="deck">Last updated 30 December 2026</p>
+      <div class="text">
       <h2>What the bot reads</h2>
       <p>Discord sends OldNews the messages in channels it can see. It looks for links in the channels your server&rsquo;s admins have chosen to watch. Messages are checked in memory and are not saved.</p>
       <h2>What the bot stores</h2>
@@ -36,8 +47,10 @@
         <li>For each link in a watched channel: a one-way fingerprint (hash) of the link, and the IDs of the message and channel it was in.</li>
       </ul>
       <p>It does not store message text, readable links, usernames or user IDs.</p>
+      <h2>If you send feedback</h2>
+      <p>Using <code>/oldnews feedback</code> posts your message in the OldNews support server, along with your username, your user ID and your server&rsquo;s ID. Other members there can see it. The bot keeps no copy, and you can ask for it to be deleted.</p>
       <h2>How it is used</h2>
-      <p>Only to spot links that were posted before and to link to the original. Nothing is sold, used for advertising or shared with anyone. Alerts are posted through Discord, whose own privacy policy applies.</p>
+      <p>Only to spot links that were posted before and to link to the original. Nothing is sold or used for advertising, and nothing is shared unless you send feedback. Alerts are posted through Discord, whose own privacy policy applies.</p>
       <h2>How long it is kept</h2>
       <ul>
         <li>Deleting a message removes its record.</li>
@@ -47,16 +60,15 @@
       <p>If the bot is offline at that moment, a record can remain until it is next looked up or is deleted by hand. You can ask for it to be deleted.</p>
       <h2>Contact</h2>
       <p>For questions or deletion requests, contact the person who runs the bot<span data-needs="support" hidden> in the <a data-link="support">support server</a></span>.</p>
+      </div>
     </article>
   </main>
 
   <footer>
-    <div class="wrap">
-      <p>OldNews, a Discord bot</p>
-      <a data-link="support" hidden>Support server</a>
-      <a href="terms.html">Terms</a>
-      <a href="privacy.html">Privacy</a>
-    </div>
+    <p>OldNews, a Discord bot</p>
+    <a data-link="support" hidden>Support server</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
   </footer>
 </body>
 </html>

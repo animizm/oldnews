@@ -7,27 +7,38 @@
   <meta name="description" content="The terms for using the OldNews Discord bot.">
   <meta property="og:title" content="Terms of service: OldNews">
   <meta property="og:description" content="The terms for using the OldNews Discord bot.">
-  <meta name="theme-color" content="#d3131b">
+  <meta name="theme-color" content="#e6dcc3">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script defer src="config.js"></script>
 </head>
 <body>
-  <header class="masthead">
-    <div class="wrap">
-      <a class="brand" href="index.html">OldNews</a>
-      <nav aria-label="Main">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#setup">Setup</a>
-        <a href="index.html#commands">Commands</a>
-      </nav>
+
+  <header class="nameplate">
+    <nav aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#setup">Setup</a>
+      <a href="index.html#commands">Commands</a>
+      <a data-link="support" hidden>Support</a>
+      <a class="add" data-link="invite" hidden>Add to Discord</a>
+    </nav>
+    <div class="title">
+      <p class="ear">All the links you&rsquo;ve already seen</p>
+      <a href="index.html"><img src="nameplate.svg" alt="OldNews" width="702" height="184"></a>
+      <p class="ear"><b>Weather</b> Reposts, heavy at times</p>
+    </div>
+    <div class="folio">
+      <span>Late Edition</span>
+      <span>Yesterday&rsquo;s News, Today</span>
+      <span>Price: Free</span>
     </div>
   </header>
 
-  <main class="wrap">
+  <main>
     <article class="legal">
       <h1>Terms of service</h1>
-      <p>Last updated 29 December 2026</p>
+      <p class="deck">Last updated 29 December 2026</p>
+      <div class="text">
       <h2>Using the bot</h2>
       <p>By adding OldNews to a server or using its commands, you agree to these terms. You must also follow Discord&rsquo;s Terms of Service and Community Guidelines.</p>
       <h2>Fair use</h2>
@@ -38,16 +49,15 @@
       <p>These terms may be updated. The date at the top shows the latest version.</p>
       <h2>Contact</h2>
       <p>For questions, contact the person who runs the bot<span data-needs="support" hidden> in the <a data-link="support">support server</a></span>.</p>
+      </div>
     </article>
   </main>
 
   <footer>
-    <div class="wrap">
-      <p>OldNews, a Discord bot</p>
-      <a data-link="support" hidden>Support server</a>
-      <a href="terms.html">Terms</a>
-      <a href="privacy.html">Privacy</a>
-    </div>
+    <p>OldNews, a Discord bot</p>
+    <a data-link="support" hidden>Support server</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
   </footer>
 </body>
 </html>
