@@ -122,8 +122,8 @@ dd { order: 2; }
 footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem .75rem; margin-top: 3rem; padding-top: 1rem; border-top: 3px double; color: var(--faded); }
 footer p { margin-right: auto; }
 footer a { padding: .3rem .75rem; }
-.github { align-self: stretch; display: flex; align-items: center; padding-inline: .5rem; }
-.github svg { width: 1.375rem; height: 1.375rem; fill: currentColor; }
+.icon { align-self: stretch; display: flex; align-items: center; padding-inline: .5rem; }
+.icon svg { width: 1.375rem; height: 1.375rem; fill: currentColor; }
 footer .copyright { width: 100%; margin: .75rem 0 0; text-align: center; font-size: .9375rem; }
 
 @media (max-width: 80rem) {
