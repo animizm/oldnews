@@ -10,8 +10,8 @@
 }
 * { box-sizing: border-box; min-width: 0; }
 [hidden] { display: none !important; }
-html { scroll-behavior: smooth; scroll-padding-top: 1rem; background: var(--paper); }
-/* Yellowed edges and paper grain */
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+/* Yellowed edges and paper grain. With no background on html, this covers the whole window on short pages too. */
 body {
   margin: 0; padding: 0 max(1rem, (100% - 76rem) / 2) 2rem; color: var(--ink); font: 1.0625rem/1.55 var(--text);
   background:
